@@ -22,6 +22,10 @@ All example commands below can be prefixed with `uv run` — e.g. `uv run pyinfr
 
 Simple: deploys two servers: one database and one web running a Python app fetched using Git.
 
+### [`docker`](./docker)
+
+Installs and configures Docker, a pyinfra port of the most-downloaded Ansible role ([`geerlingguy.docker`](https://github.com/geerlingguy/ansible-role-docker)).
+
 ## Specific Features
 
 ### [`deploy-functions`](./deploy-functions)
